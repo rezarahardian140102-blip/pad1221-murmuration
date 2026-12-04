@@ -1,3 +1,4 @@
+// The word names the sound-shape of starlings flocking in one breath.
 import { mkdirSync, writeFileSync } from 'node:fs';
 
 const WORD = 'Murmuration';
